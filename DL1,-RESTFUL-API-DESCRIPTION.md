@@ -17,6 +17,6 @@ We would be using CRUD RESTFul API's for this framework. CRUD REST API (Create, 
 |:------: |:----------:|:----------------:|
 |RESTful API description - Overview | Talha_Zeeshan |  3 Hours | 
 |RESTful API description - Main Concept & Relations |Kazi_Haque|  3 Hours | 
-|RESTful API description|justin_seby - Related Work|  3 Hours | 
+|RESTful API description - Related Work|justin_seby|  3 Hours | 
 |RESTful API description - Main Concept & Relations | Prasasthy_Balasubramanian|  3 Hours | 
 |||| 
