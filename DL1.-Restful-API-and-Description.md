@@ -14,11 +14,11 @@ We would be using CRUD RESTFul APIs for this framework. CRUD REST API (Create, R
 
 While exploring the CRUD REST APIs that are utilized for log summarization, the following have been observed:
 
-Elasticsearch API: The Elasticsearch search engine, which is frequently used for log analysis and visualization, is made accessible through this API. Developers can conduct elaborate searches and aggregations on the log data as well as generate, read, update, and remove the data using this API.
+1. Elasticsearch API: The Elasticsearch search engine, which is frequently used for log analysis and visualization, is made accessible through this API. Developers can conduct elaborate searches and aggregations on the log data as well as generate, read, update, and remove the data using this API.
 
-Logstash API: The Logstash data processing pipeline, which is frequently used for log ingestion, transformation, and storage, gives access to log data stored there through this API. Developers can create, read, update, and remove log data using this API, as well as change the data.
+2. Logstash API: The Logstash data processing pipeline, which is frequently used for log ingestion, transformation, and storage, gives access to log data stored there through this API. Developers can create, read, update, and remove log data using this API, as well as change the data.
 
-AWS CloudWatch API: This API gives users access to log data kept in the cloud-based logging and monitoring service Amazon Web Services (AWS) CloudWatch. Developers can conduct intricate searches and aggregations on the log data as well as generate, read, update, and remove the data using this API.
+3. AWS CloudWatch API: This API gives users access to log data kept in the cloud-based logging and monitoring service Amazon Web Services (AWS) CloudWatch. Developers can conduct intricate searches and aggregations on the log data as well as generate, read, update, and remove the data using this API.
 # Resource Allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
