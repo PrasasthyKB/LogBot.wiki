@@ -15,8 +15,8 @@ We would be using CRUD RESTFul API's for this framework. CRUD REST API (Create, 
 # Resource Allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|API provided to upload log files + Python-flask framework| Talha_Zeeshan| Basic - 6/3/2023, final - 27/3/2023| 
-|API provided to access/download summary + Database|Kazi_Haque| Basic - 13/2/2023, Final - 27/3/2023| 
-|API provided to query summary + UI |justin_seby| Basic - 6/3/2023, final - 1/5/2023| 
-|API provided to query uploaded file or small talk + Analysis and generation algorithm| Prasasthy_Balasubramanian|Basic - 6/3/2023, final - 1/5/2023| 
+|RESTful API description - Overview | Talha_Zeeshan |  3 Hours | 
+|RESTful API description - Main Concept & Relations |Kazi_Haque|  3 Hours | 
+|RESTful API description|justin_seby - Related Work|  3 Hours | 
+|RESTful API description - Main Concept & Relations | Prasasthy_Balasubramanian|  3 Hours | 
 |||| 
