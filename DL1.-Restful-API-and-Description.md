@@ -23,7 +23,7 @@ While exploring the similar CRUD REST APIs that are utilized for log summarizati
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |RESTful API description - Overview | Talha_Zeeshan |  3 Hours | 
-|RESTful API description - Main Concept & Relations |Kazi_Haque|  3 Hours | 
+|RESTful API description - API Uses |Kazi_Haque|  3 Hours | 
 |RESTful API description - Related Work|justin_seby|  3 Hours | 
 |RESTful API description - Main Concept & Relations | Prasasthy_Balasubramanian|  3 Hours | 
 |||| 
