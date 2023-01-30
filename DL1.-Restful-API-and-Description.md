@@ -11,9 +11,13 @@ A security analyst group working for a financial organization could use Web API 
 
 # Related Work
 We would be using CRUD RESTFul APIs for this framework. CRUD REST API (Create, Read, Update, Delete Representational State Transfer Application Programming Interface) is a commonly used design pattern for implementing web services. A CRUD REST API provides a way to create, read, update and delete log data entries in a log summarization project through the use of HTTP methods (POST, GET, PUT and DELETE).  The API allows for efficient storage, retrieval, updating, and deletion of summarized log data for analysis. A CRUD REST API is a valuable tool in log summarization projects. This type of API provides a standardized interface for accessing log data, making it easier to integrate with other systems and tools. This standardization helps to streamline data management, making it more efficient to retrieve the data needed for analysis. The security of log data is also improved with a CRUD REST API. Only authorized users are granted access to the data, which reduces the risk of data breaches and unauthorized access. In terms of ease of integration, the CRUD REST API is widely adopted and has strong support in many programming languages. This makes it easy to integrate with other systems and tools, ensuring a seamless process for log data analysis. The standardization and ease of integration of a CRUD REST API help to make log data analysis a more streamlined process.
+
 While exploring the CRUD REST APIs that are utilized for log summarization, the following have been observed:
+
 Elasticsearch API: The Elasticsearch search engine, which is frequently used for log analysis and visualization, is made accessible through this API. Developers can conduct elaborate searches and aggregations on the log data as well as generate, read, update, and remove the data using this API.
+
 Logstash API: The Logstash data processing pipeline, which is frequently used for log ingestion, transformation, and storage, gives access to log data stored there through this API. Developers can create, read, update, and remove log data using this API, as well as change the data.
+
 AWS CloudWatch API: This API gives users access to log data kept in the cloud-based logging and monitoring service Amazon Web Services (AWS) CloudWatch. Developers can conduct intricate searches and aggregations on the log data as well as generate, read, update, and remove the data using this API.
 # Resource Allocation
 |**Task** | **Student**|**Estimated time**|
