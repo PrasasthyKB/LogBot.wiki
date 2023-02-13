@@ -6,6 +6,13 @@ The APIs allow the user to upload data and ask interactive questions to the chat
 
 ![relations](https://user-images.githubusercontent.com/42223121/215597928-dad4ef26-3b09-4f0b-8537-de012e81ffea.png)
 
+A hierarchical overview of logBot API can be described as followed:
+
+![image](https://user-images.githubusercontent.com/42223121/218526701-3cd095ed-6cab-4282-a906-2cd8311be261.png)
+
+The API allows users to add, update and remove log files. The user can upload multiple log files and perform analytics on the log file itself or query for a summary via the logBot. The files can be queried via the logBot without having a summary attached to them and thus the queries will return the relevant data based on the query itself and the rules of the natural language processing model. In case of a summary, each log will have one unique summary attributed to it. Each summary will summarize the data that is present in the log file and present it to the user with relevant properties highlighted, meaning the summary itself does not have unique properties and will be unique to the relevant log file to which it is attributed. Each summary itself can be further queried to highlight certain segments of the log file or for gaining more analytical data based on more refined queries.
+
+       
 # API Uses
 A security analyst group working for a financial organization could use Web API to analyze log files from their network security devices, such as firewalls, intrusion detection systems, and routers. The group could upload log files to the API and use its natural language processing capabilities to ask questions about the log data. For example, the group could ask questions like "What are the most frequent attack types in the log file?", "What is the distribution of log events by severity?", or "What is the origin of the most severe attacks?". The API's ability to process and analyze large amounts of log data in real time would allow the group to quickly and efficiently identify anomalies and potential security threats. As mentioned before, the group could upload multiple log files to the API, each with a distinct name, and refer to the previously uploaded files in their queries. The API would save all uploaded files as historical data in a database, allowing the group to refer back to previous conversations and easily compare the results from different log files. In this use case, the Web API serves as a log analysis tool for the security analyst group, allowing them to quickly and easily analyze log data from their network security devices and make data-driven decisions to improve the security of their network.
 
