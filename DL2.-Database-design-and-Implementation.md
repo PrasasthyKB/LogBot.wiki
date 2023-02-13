@@ -1,6 +1,8 @@
 ## Database design
 
 ### User Table
+A user is an entity that can upload, edit and delete logfiles in the logbot corresponding to themselves. The user model contains basic details on the user, which can be updated to contain more data required for client applications.
+
 | Name | Type | Restrictions | Description | Link |
 | --- | --- | --- | --- | --- |
 | loginid | Int | Not Null | The unique login id attributed to each user |  |
@@ -9,6 +11,8 @@
 | timeStamp | TimeStamp | Not Null | The timestamp at which this document was inserted into the collection |  |
 
 ### Document Table
+The table contains details to uniquely identify the log files that are added to the logbot. Each document has a unique id which is mapped to the user id to show ownership of that document and to ensure only the owner has access to it. The table contains its content and summary.
+
 | Name | Type | Restrictions | Description | Link |
 | --- | --- | --- | --- | --- |
 | loginid | Int | Not Null | The unique login id attributed to the user that maps to this document showing ownership |  |
@@ -18,6 +22,8 @@
 | timeStamp | TimeStamp | Not Null | The timestamp at which this document was inserted into the collection |  |
 
 ### Chat-History Table
+This table contains details related to the chat-history between a user and the logbot. Each chat is uniquely identifiable and is mapped to a single unique user. This table contains the chat history of the user and the logbot, the queries and the responses.
+
 | Name | Type | Restrictions | Description | Link |
 | --- | --- | --- | --- | --- |
 | loginid | Int | Not Null | The unique login id attributed to the user that maps to this document showing ownership |  |
@@ -28,6 +34,8 @@
 | timeStamp | TimeStamp | Not Null | The timestamp at which this document was inserted into the collection |  |
 
 ### Small-Talk Table
+This table contains the any small-talk that happens between a user and the logbot. It contains the tags which labels the chat, the patter submitted by the user, the response and the context of the conversation. This is a general purpose table and does not need to be mapped to any unique id.
+
 | Name | Type | Restrictions | Description | Link |
 | --- | --- | --- | --- | --- |
 | tag | String | Not Null | String representation of the tag attributed to this small talk |  |
