@@ -42,3 +42,11 @@ This table contains the any small-talk that happens between a user and the logbo
 | patterns | Array<String> | Not Null | An array of string that represents the users small-talk |  |
 | responses | Array<String> | Not Null | An array of string that represents the logbots response to a users small-talk |  |
 | context | Array<String> | Not Null | An array of string that represents the context of the small-talk between the user and the logbot |  |
+
+
+![image](https://user-images.githubusercontent.com/42223121/218582342-63cdb679-154c-4a59-aa54-3f12394ba48f.png)
+
+![image](https://user-images.githubusercontent.com/42223121/218582579-508bc95c-21a6-47c7-aef5-ab35cb06c25e.png)
+
+
+
