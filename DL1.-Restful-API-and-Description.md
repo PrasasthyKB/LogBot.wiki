@@ -23,6 +23,7 @@ While exploring the similar CRUD REST APIs that are utilized for log summarizati
 
 1. Data Processing APIs:
    - Logstash API: The Logstash data processing pipeline, which is frequently used for log ingestion, transformation, and storage, gives access to log data stored there through this API. Developers can create, read, update, and remove log data using this API, as well as change the data.Logstash also supports various client examples for popular programming languages such as Java, Python, and Ruby. A client application that uses Logstash API is Filebeat. Filebeat is a lightweight agent that monitors log files and sends log events to Logstash for further processing. Filebeat interacts with Logstash API to parse and transforms the log data and also to send the data to Elasticsearch for indexing.
+[https://www.elastic.co/guide/en/beats/filebeat/current/http-endpoint.html]
 2. Search and Aggregation APIs: 
    - Elasticsearch API: The Elasticsearch search engine, which is frequently used for log analysis and visualization, is made accessible through this API. Developers can conduct elaborate searches and aggregations on the log data as well as generate, read, update, and remove the data using this API.An example client application that uses Elasticsearch API is Kibana. Kibana is a web-based visualization platform that provides an interactive way to search, analyze, and visualize log data stored in Elasticsearch. Kibana interacts with Elasticsearch API to query the log data and generate visualizations, such as charts and graphs.
 
