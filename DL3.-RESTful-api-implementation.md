@@ -1,4 +1,8 @@
 # RESTful API implementation
+##URI Resource Tree
+---
+
+:pencil2: *Implement the resource tree
 
 ## List of implemented resources
 
@@ -17,8 +21,9 @@
 |DelTag       |              |          Delete the tag            |             DELETE         |      Yes       |
 |SignUp      |              |       Create profile               |            POST          |        Yes     |
 |Login       |              |            For users who have already logged in, the system will allow access to chat history that includes the most recent 15 queries and responses. Additionally, users will be able to load all the historical files, including the summary and tag information associated with each document.          |            POST          |       Yes      |
-|Resource Name x       |              |                      |                      |             |
-|Resource Name x       |              |                      |                      |             |
+|Resource Name x       |              |         Reload a document and access its chat history             |              POST        |     Yes        |
+|Resource Name x       |              |              Update the summary data        |         PATCH             |        Yes     |
+|Resource Name x       |              |              Update the tag        |         PATCH             |        Yes     |
 
 ---
 
