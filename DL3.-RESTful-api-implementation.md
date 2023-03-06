@@ -2,12 +2,6 @@
 
 ## List of implemented resources
 
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-</details>
 
 ---
 
