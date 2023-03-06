@@ -78,9 +78,9 @@
 
 ## REST conformance
 
-In REST, the uniform interface principle mandates the use of a standardized set of methods for interacting with web resources. Typically, RESTful APIs use the standard HTTP methods, including GET, POST, PUT, and DELETE, to manipulate resources. This section provides a detailed description of how our API adheres to the REST principles of Addressability, Uniform interface, and Statelessness.
+ This section provides a detailed description of how our API adheres to the REST principles of Addressability, Uniform interface, and Statelessness.
 1. Addressability :
-2. Uniform Interface :
+2. Uniform Interface : In REST, the uniform interface principle mandates the use of a standardized set of methods for interacting with web resources. Typically, RESTful APIs use the standard HTTP methods, including GET, POST, PUT, and DELETE, to manipulate resources.
 3. Statelessness :
 
 ---
