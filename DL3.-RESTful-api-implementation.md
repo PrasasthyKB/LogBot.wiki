@@ -17,7 +17,10 @@
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |  UploadFile  |              |        User uploading the document              |                GET      |      Yes       |
 |GenSumm       |              |       Summery generation of the log file               |         POST             |       Yes      |
-|Resource Name 2       |              |                      |                      |             |
+|GenTag     |              |      Tag generation (Anomaly detected/ No Anomaly)                |         POST             |       Yes      |
+|DelDoc      |              |     Delete the document                 |            DELETE          |   Yes          |
+|DelSumm    |              |           Delete the Summary           |          DELETE            |          Yes   |
+|DelTag       |              |          Delete the tag            |             DELETE         |      Yes       |
 |Resource Name 2       |              |                      |                      |             |
 |Resource Name 2       |              |                      |                      |             |
 |Resource Name 2       |              |                      |                      |             |
