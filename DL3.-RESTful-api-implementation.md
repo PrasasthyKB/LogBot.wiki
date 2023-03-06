@@ -78,20 +78,13 @@
 
 ## REST conformance
 
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-</details>
+In REST, the uniform interface principle mandates the use of a standardized set of methods for interacting with web resources. Typically, RESTful APIs use the standard HTTP methods, including GET, POST, PUT, and DELETE, to manipulate resources. This section provides a detailed description of how our API adheres to the REST principles of Addressability, Uniform interface, and Statelessness.
+1. Addressability :
+2. Uniform Interface :
+3. Statelessness :
 
 ---
 
-:pencil2: *Write your text here*
-
----
-
-</details>
 
 ### URL Converters
 
