@@ -15,7 +15,12 @@
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
+|  UploadFile  |              |        User uploading the document              |                GET      |      Yes       |
+|GenSumm       |              |       Summery generation of the log file               |         POST             |       Yes      |
+|Resource Name 2       |              |                      |                      |             |
+|Resource Name 2       |              |                      |                      |             |
+|Resource Name 2       |              |                      |                      |             |
+|Resource Name 2       |              |                      |                      |             |
 |Resource Name 2       |              |                      |                      |             |
 
 ---
