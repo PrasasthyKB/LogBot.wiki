@@ -1,5 +1,5 @@
 # RESTful API implementation
-##URI Resource Tree
+## URI Resource Tree
 ---
 
 :pencil2: *Implement the resource tree
