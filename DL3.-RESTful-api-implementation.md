@@ -21,10 +21,10 @@
 |DelDoc      |              |     Delete the document                 |            DELETE          |   Yes          |
 |DelSumm    |              |           Delete the Summary           |          DELETE            |          Yes   |
 |DelTag       |              |          Delete the tag            |             DELETE         |      Yes       |
-|Resource Name 2       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|SignUp      |              |       Create profile               |            POST          |        Yes     |
+|Login       |              |            For users who have already logged in, the system will allow access to chat history that includes the most recent 15 queries and responses. Additionally, users will be able to load all the historical files, including the summary and tag information associated with each document.          |            POST          |       Yes      |
+|Resource Name x       |              |                      |                      |             |
+|Resource Name x       |              |                      |                      |             |
 
 ---
 
