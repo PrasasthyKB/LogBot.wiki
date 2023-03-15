@@ -112,8 +112,11 @@
 
 ### Authentication
 
+For our API, We have used JWT-based authentication. JWT stands for JSON Web Token, and it is a compact, URL-safe means of representing claims to be transferred between two parties. JWTs are often used as a means of authentication and authorization in web applications.
 
----
+When a user log in, the server generates a JWT token containing the information about the user (In our case User ID). The token is sent back t the client where it is stored in a cookie or in local storage. For each subsequent request user makes, the JWT token is sent back to the server side as part of the request header. The server then verifies the authenticity of the token and, if valid grants the user access. 
+
+Benefits of JWT-based authentication: Stateless, Scalable, Secure, and Portable due to containing all necessary information for authentication and authorization, simplifying scaling and reducing session-related bugs, being signed and optionally encrypted with a secret key, and being self-contained for easy transfer between systems.
 
 :pencil2: *Write your text here*
 
