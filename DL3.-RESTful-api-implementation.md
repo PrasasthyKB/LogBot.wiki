@@ -75,9 +75,14 @@
 
 ## REST conformance
 
- This section provides a detailed description of how our API adheres to the REST principles of Addressability, Uniform interface, and Statelessness.
+This section provides a detailed description of how our API adheres to the REST principles of Addressability, Uniform interface, and Statelessness.
 1. Addressability :
-2. Uniform Interface : In REST, the uniform interface principle mandates the use of a standardized set of methods for interacting with web resources. Typically, RESTful APIs use the standard HTTP methods, including GET, POST, PUT, and DELETE, to manipulate resources.
+
+2. Uniform Interface : In REST, the uniform interface principle mandates the use of a standardized set of methods for interacting with web resources. It requires that the actions taken on resources in a RESTful API must be based on standard HTTP methods. These methods are defined by the HTTP protocol and include GET, PUT, POST, and DELETE. By adhering to these standard methods, RESTful APIs ensure that actions on resources work consistently across different APIs.
+
+The resources we have defined adhere to the standard usage of HTTP methods, where GET retrieves the resource (or a list of resources for a collection), DELETE removes the resource, PUT replaces the existing resource, and POST adds a new resource to the collection it is called on. As an illustration, the HTTP method allowed for the "DelDoc" resource is DELETE.
+
+
 3. Statelessness : In this project, JWT is used to achieve statelessness by eliminating the need for server-side management. In contract with traditional applications, with JWT, all necessary user data is contained within the token itself, which is sent with each request from client to server. JWT eliminates the need for server-side session data storage as it contains all required information for authentication and authorization. This approach results in a stateless implementation, which eliminates the need for session management and server-side state data storage. 
 
     This makes the system stateless, which simplifies scaling and reduces the chances of session-related bugs. Since the server does not need to maintain any session data, it becomes easier to scale the application horizontally by adding more servers to the system. Furthermore, by eliminating the need for session data, session-related bugs such as session hijacking, timing attacks, and race conditions are also eliminated.
