@@ -20,7 +20,7 @@
 |ReloadDoc       |       /api/reloaddocchat/ReloadDoc/       |         Reload a document and access its chat history             |              GET|     Yes        |
 |UpdateSum      |       /api/updatesum/UpdateSum/       |              Update the summary data        |         PATCH             |        Yes     |
 |UpdateTag       |       /api/updatetag/UpdateTag/       |              Update the tag        |         PATCH             |        Yes     |
-|QueriesRes       |       /api/chatwindowQ/QueriesRes/       |                     |               |           |
+|QueriesRes       |       /api/chatwindowQ/QueriesRes/       |               queries and responses      |   POST            |      Yes     |
 
 ---
 
