@@ -48,3 +48,11 @@ This table contains the any small-talk that happens between a user and the logbo
 ![image](https://user-images.githubusercontent.com/42223121/218585900-917de80a-e182-44ef-8473-e8b4179087ae.png)
 
 
+# Resource Allocation
+|**Task** | **Student**|**Estimated time**|
+|:------: |:----------:|:----------------:|
+|Database design and Implementation - Design & documentation | Talha_Zeeshan |  3 Hours | 
+|Database design and Implementation - Code & Implementation |Kazi_Haque|  3 Hours | 
+|Database design and Implementation - Design & documentation|justin_seby|  3 Hours | 
+|Database design and Implementation - Code & Implementations | Prasasthy_Balasubramanian|  3 Hours | 
+|||| 
