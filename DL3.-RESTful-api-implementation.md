@@ -1,8 +1,4 @@
 # RESTful API implementation
-## URI Resource Tree
----
-
-:pencil2: *Implement the resource tree
 
 ## List of implemented resources
 
