@@ -114,7 +114,6 @@ This section provides a detailed description of how our API adheres to the REST 
 ---
 
 ### Authentication
-:pencil2: *Write your text here*
 For our API, We have used JWT-based authentication. JWT stands for JSON Web Token, and it is a compact, URL-safe means of representing claims to be transferred between two parties. JWTs are often used as a means of authentication and authorization in web applications.
 
 When a user log in, the server generates a JWT token containing the information about the user (In our case User ID). The token is sent back t the client where it is stored in a cookie or in local storage. For each subsequent request user makes, the JWT token is sent back to the server side as part of the request header. The server then verifies the authenticity of the token and, if valid grants the user access. 
