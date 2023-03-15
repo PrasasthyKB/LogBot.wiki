@@ -9,7 +9,7 @@
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|  UploadFile  |       /api/uploaddocument/uploadfile/       |        User uploading the document              |                GET      |      Yes       |
+|  UploadFile  |       /api/uploaddocument/uploadfile/       |        User uploading the document              |                POST      |      Yes       |
 |GenSumm       |     /api/generatesummary/GenSumm/         |       Summery generation of the log file               |         POST             |       Yes      |
 |GenTag     |         /api/generatetag/GenTag/     |      Tag generation (Anomaly detected/ No Anomaly)                |         POST             |       Yes      |
 |DelDoc      |       /api/deletedocall/DelDoc/       |     Delete the document                 |            DELETE          |   Yes          |
