@@ -132,8 +132,8 @@ Benefits of JWT-based authentication: Stateless, Scalable, Secure, and Portable 
 |Group Meetings|All|4 Hours| 
 |Coding & Implementation | Talha_Zeeshan |  6 Hours | 
 |Coding & Implementation |Prasasthy_Balasubramanian|  6 Hours | 
-|Testing and documentation - Design & documentation|justin_seby|  5 Hours | 
-|Documentation|Kazi_Haque |  2 Hour | 
+|Testing and documentation |justin_seby|  5 Hours | 
+|Documentation|Kazi_Haque |  2 Hours | 
 |||| 
 
 
