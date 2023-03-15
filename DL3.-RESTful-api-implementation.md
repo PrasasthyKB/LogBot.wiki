@@ -79,8 +79,8 @@ This section provides a detailed description of how our API adheres to the REST 
 1. Addressability :
 
 2. Uniform Interface : In REST, the uniform interface principle mandates the use of a standardized set of methods for interacting with web resources. It requires that the actions taken on resources in a RESTful API must be based on standard HTTP methods. These methods are defined by the HTTP protocol and include GET, PUT, POST, and DELETE. By adhering to these standard methods, RESTful APIs ensure that actions on resources work consistently across different APIs.
-
-The resources we have defined adhere to the standard usage of HTTP methods, where GET retrieves the resource (or a list of resources for a collection), DELETE removes the resource, PUT replaces the existing resource, and POST adds a new resource to the collection it is called on. As an illustration, the HTTP method allowed for the "DelDoc" resource is DELETE.
+   
+   The resources we have defined adhere to the standard usage of HTTP methods, where GET retrieves the resource (or a list of resources for a collection), DELETE removes the resource, PUT replaces the existing resource, and POST adds a new resource to the collection it is called on. As an illustration, the HTTP method allowed for the "DelDoc" resource is DELETE.
 
 
 3. Statelessness : In this project, JWT is used to achieve statelessness by eliminating the need for server-side management. In contract with traditional applications, with JWT, all necessary user data is contained within the token itself, which is sent with each request from client to server. JWT eliminates the need for server-side session data storage as it contains all required information for authentication and authorization. This approach results in a stateless implementation, which eliminates the need for session management and server-side state data storage. 
