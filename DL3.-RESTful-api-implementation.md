@@ -13,17 +13,17 @@
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|  UploadFile  |              |        User uploading the document              |                GET      |      Yes       |
-|GenSumm       |              |       Summery generation of the log file               |         POST             |       Yes      |
-|GenTag     |              |      Tag generation (Anomaly detected/ No Anomaly)                |         POST             |       Yes      |
-|DelDoc      |              |     Delete the document                 |            DELETE          |   Yes          |
-|DelSumm    |              |           Delete the Summary           |          DELETE            |          Yes   |
-|DelTag       |              |          Delete the tag            |             DELETE         |      Yes       |
-|SignUp      |              |       Create profile               |            POST          |        Yes     |
-|Login       |              |            For users who have already logged in, the system will allow access to chat history that includes the most recent 15 queries and responses. Additionally, users will be able to load all the historical files, including the summary and tag information associated with each document.          |            POST          |       Yes      |
-|Resource Name x       |              |         Reload a document and access its chat history             |              POST        |     Yes        |
-|Resource Name x       |              |              Update the summary data        |         PATCH             |        Yes     |
-|Resource Name x       |              |              Update the tag        |         PATCH             |        Yes     |
+|  UploadFile  |       /uploaddocument/uploadfile/       |        User uploading the document              |                GET      |      Yes       |
+|GenSumm       |     /generatesummary/GenSumm/         |       Summery generation of the log file               |         POST             |       Yes      |
+|GenTag     |         /generatetag/GenTag/     |      Tag generation (Anomaly detected/ No Anomaly)                |         POST             |       Yes      |
+|DelDoc      |       /deletedocall/DelDoc/       |     Delete the document                 |            DELETE          |   Yes          |
+|DelSumm    |     /generatesummary/GenSumm/         |           Delete the Summary           |          DELETE            |          Yes   |
+|DelTag       |    /generatetag/GenTag/          |          Delete the tag            |             DELETE         |      Yes       |
+|SignUp      |      /authentication/signup/        |       Create profile               |            POST          |        Yes     |
+|Login       |        /authentication/login/      |            For users who have already logged in, the system will allow access to chat history that includes the most recent 15 queries and responses. Additionally, users will be able to load all the historical files, including the summary and tag information associated with each document.          |            POST          |       Yes      |
+|ReloadDoc       |       /reloaddocchat/ReloadDoc/       |         Reload a document and access its chat history             |              POST        |     Yes        |
+|UpdateSum      |       /updatesum/UpdateSum/       |              Update the summary data        |         PATCH             |        Yes     |
+|UpdateTag       |       /updatetag/UpdateTag/       |              Update the tag        |         PATCH             |        Yes     |
 
 ---
 
