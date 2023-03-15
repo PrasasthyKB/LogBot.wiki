@@ -16,8 +16,8 @@
 |DelSumm    |     /api/generatesummary/GenSumm/         |           Delete the Summary           |          DELETE            |          Yes   |
 |DelTag       |    /api/generatetag/GenTag/          |          Delete the tag            |             DELETE         |      Yes       |
 |SignUp      |      /api/authentication/signup/        |       Create profile               |            POST          |        Yes     |
-|Login       |        /api/authentication/login/      |            For users who have already logged in, the system will allow access to chat history that includes the most recent 15 queries and responses. Additionally, users will be able to load all the historical files, including the summary and tag information associated with each document.          |            POST          |       Yes      |
-|ReloadDoc       |       /api/reloaddocchat/ReloadDoc/       |         Reload a document and access its chat history             |              POST        |     Yes        |
+|Login       |        /api/authentication/login/      |            For users who have already logged in, the system will allow access to chat history that includes the most recent 15 queries and responses. Additionally, users will be able to load all the historical files, including the summary and tag information associated with each document.          |            GET          |       Yes      |
+|ReloadDoc       |       /api/reloaddocchat/ReloadDoc/       |         Reload a document and access its chat history             |              GET|     Yes        |
 |UpdateSum      |       /api/updatesum/UpdateSum/       |              Update the summary data        |         PATCH             |        Yes     |
 |UpdateTag       |       /api/updatetag/UpdateTag/       |              Update the tag        |         PATCH             |        Yes     |
 |QueriesRes       |       /api/chatwindowQ/QueriesRes/       |                     |               |           |
