@@ -76,7 +76,11 @@
 ## REST conformance
 
 This section provides a detailed description of how our API adheres to the REST principles of Addressability, Uniform interface, and Statelessness.
-1. Addressability :
+1. Addressability : The addressability principle in REST mandates that every resource should have a unique and addressable URI. This means that each resource in the above table, such as "UploadFile," "GenSumm," "DelDoc," and so on, has a specific and unique identifier that can be accessed using a URL.
+
+When a client needs to interact with a particular resource, it can send an HTTP request to the corresponding URI associated with that resource. For instance, if a client wants to upload a document, it can send an HTTP GET request to the "UploadFile" URI "/api/uploaddocument/uploadfile/".
+
+The addressability principle ensures that each resource in the API can be uniquely identified and accessed by clients, making it easier to retrieve, modify, or delete resources. Furthermore, because each resource has a unique URI, clients can cache the response, allowing for faster and more efficient retrieval of resources in the future.
 
 2. Uniform Interface : In REST, the uniform interface principle mandates the use of a standardized set of methods for interacting with web resources. It requires that the actions taken on resources in a RESTful API must be based on standard HTTP methods. These methods are defined by the HTTP protocol and include GET, PUT, POST, and DELETE. By adhering to these standard methods, RESTful APIs ensure that actions on resources work consistently across different APIs.
    
