@@ -111,7 +111,7 @@ This section provides a detailed description of how our API adheres to the REST 
 
 ---
 
-:pencil2: *Write your text here*
+Caching is to be used in the UserItem resources only because those are the resources that wouldn't need to be changed or updated regularly once they are added. We used a SimpleCache type of cache because it uses a local Python dictionary for caching
 
 ---
 
