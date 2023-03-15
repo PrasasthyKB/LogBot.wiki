@@ -24,6 +24,7 @@
 |ReloadDoc       |       /reloaddocchat/ReloadDoc/       |         Reload a document and access its chat history             |              POST        |     Yes        |
 |UpdateSum      |       /updatesum/UpdateSum/       |              Update the summary data        |         PATCH             |        Yes     |
 |UpdateTag       |       /updatetag/UpdateTag/       |              Update the tag        |         PATCH             |        Yes     |
+|QueriesRes       |       /chatwindowQ/QueriesRes/       |                     |               |           |
 
 ---
 
