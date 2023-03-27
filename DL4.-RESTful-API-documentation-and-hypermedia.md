@@ -133,6 +133,6 @@ In the API, some custom link relations were needed. We introduce a namespace as 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Meeting|All|1 hour| 
-|Documentation|Talha Zeeshan|1 hour| 
+|Documentation|Talha Zeeshan|0.5 hour| 
 |||| 
 |||| 
