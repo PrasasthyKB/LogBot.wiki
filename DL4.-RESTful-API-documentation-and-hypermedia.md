@@ -98,7 +98,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>Put the link to your API documentation here</em>
+:pencil2: <em>WORK IN PROGRESS</em>
 
 
 ---
@@ -111,7 +111,14 @@ For all resources you must cover:
 </summary>
 
 <bloquote>
-Declare your chosen mediatype, and provide your reasoning for choosing that mediatype. For each custom link relation defined in your API's namespace, explain why it was needed (i.e. why there wasn't a suitable relation in the IANA standard). Explain how Connectedness is achieved in your API.
+We implemented the Hypermedia relations using the Mason mediatype. We chose this media type because it was presented during the lectures, and it was the only one we had experience in. It also carried all the features to easily and clearly implement the relations in our resources. To support the Mason media type, we take advantage of the utilities presented by the Flask-RestX python library.
+
+
+In the API, some custom link relations were needed. We introduce a namespace as userlog. The custom links introduced are:
+
+* logs-all: This link point to the main endpoint of our API, and is necessary for navigating it correctly. It points to a collection of Logs File Resources related to a user. Since this depends on our API structure, no suitable relation in the IANA standard was found
+* add-logfile: This link is used to expose the syntax and requirements for POST methods necessary for adding log file resources. Again, no IANA standard relation was found to add elements to a collection.
+* user-logchat: This link point to the collection of the chat of a specific log file resource owned by the user. Since they are very specific to our API structure, custom relations were necessary.
 </bloquote>
 </details>
 
@@ -125,7 +132,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Meeting|All|1 hour| 
+|Documentation|Talha Zeeshan|1 hour| 
 |||| 
 |||| 
